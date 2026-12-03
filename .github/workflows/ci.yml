@@ -151,6 +151,9 @@ jobs:
 
   deploy:
     name: Deploy verified static site
+    env:
+      # A retried job can still see artifacts uploaded by an earlier attempt.
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: [quality, browser, lighthouse]
     runs-on: ubuntu-24.04
@@ -180,6 +183,9 @@ jobs:
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
       - name: Deploy Pages artifact
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}

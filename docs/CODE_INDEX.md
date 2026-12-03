@@ -1739,7 +1739,7 @@
 | 64 | custom property | `--radius` |
 | 65 | custom property | `--radius-lg` |
 | 66 | custom property | `--shell` |
-| 1066 | custom property | `--shell` |
+| 1087 | custom property | `--shell` |
 
 ## `tests/e2e/current-applications.spec.ts`
 
@@ -1898,19 +1898,22 @@
 | 376 | variable | `scan` |
 | 412 | variable | `skipLink` |
 | 422 | variable | `results` |
-| 433 | variable | `bodyWidth` |
-| 435 | variable | `cards` |
-| 436 | variable | `first` |
-| 437 | variable | `second` |
-| 441 | variable | `navigation` |
-| 442 | variable | `links` |
-| 443 | variable | `expectedNavigation` |
-| 455 | variable | `rows` |
-| 458 | variable | `box` |
-| 475 | variable | `about` |
-| 495 | variable | `revision` |
-| 497 | variable | `search` |
-| 499 | variable | `index` |
+| 438 | variable | `paths` |
+| 440 | variable | `backend` |
+| 441 | variable | `qa` |
+| 446 | variable | `bodyWidth` |
+| 448 | variable | `cards` |
+| 449 | variable | `first` |
+| 450 | variable | `second` |
+| 454 | variable | `navigation` |
+| 455 | variable | `links` |
+| 456 | variable | `expectedNavigation` |
+| 468 | variable | `rows` |
+| 471 | variable | `box` |
+| 488 | variable | `about` |
+| 508 | variable | `revision` |
+| 510 | variable | `search` |
+| 512 | variable | `index` |
 
 ## `tests/e2e/upgrades.spec.ts`
 

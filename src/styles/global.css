@@ -264,7 +264,7 @@
     z-index: -1;
     width: 30rem;
     height: 30rem;
-    right: -12rem;
+    right: 0;
     top: 2rem;
     border-radius: 50%;
     background: color-mix(in srgb, var(--aqua) 34%, transparent);
@@ -1059,15 +1059,6 @@
     .role-grid {
       grid-template-columns: repeat(2, 1fr);
     }
-  }
-
-  @media (max-width: 720px) {
-    :root {
-      --shell: min(100% - 1.5rem, 1180px);
-    }
-    html {
-      scroll-behavior: auto;
-    }
     .site-header {
       grid-template-columns: 1fr auto;
       min-height: 5.5rem;
@@ -1089,13 +1080,21 @@
     .header-cta {
       display: none;
     }
+  }
+
+  @media (max-width: 720px) {
+    :root {
+      --shell: min(100% - 1.5rem, 1180px);
+    }
+    html {
+      scroll-behavior: auto;
+    }
     .hero {
       padding-top: 3rem;
     }
     .hero::before {
       width: 18rem;
       height: 18rem;
-      right: -8rem;
     }
     .hero__cases {
       grid-template-columns: 1fr;

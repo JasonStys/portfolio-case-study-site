@@ -428,6 +428,19 @@ test("supports keyboard navigation and has no detectable WCAG A or AA violations
 test("preserves a single-column mobile reading order without horizontal overflow", async ({
   page,
 }, info) => {
+  for (const width of [768, 320]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto("./");
+    expect(await page.locator("body").evaluate((body) => body.scrollWidth)).toBeLessThanOrEqual(
+      width,
+    );
+  }
+  const paths = page.locator(".hero__cases article");
+  await expect(paths).toHaveCount(2);
+  const backend = await paths.nth(0).boundingBox();
+  const qa = await paths.nth(1).boundingBox();
+  if (!backend || !qa) throw new Error("A homepage reading path has no rendered bounds.");
+  expect(qa.y).toBeGreaterThanOrEqual(backend.y + backend.height);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("./projects/");
   const bodyWidth = await page.locator("body").evaluate((body) => body.scrollWidth);

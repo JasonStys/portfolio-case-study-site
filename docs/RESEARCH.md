@@ -43,6 +43,11 @@ the [Zod collection-validation advisory](https://github.com/advisories/GHSA-mrhx
 The exact lock, lint/type checks, build, three-engine browser tests and actual
 Lighthouse runs validate compatibility; no advisory is suppressed.
 
+## December 2026 deployment audit
+
+The homepage deployment checks the full npm lock with `npm audit --audit-level=high`.
+The December 3 lock update moves [cross-spawn](https://github.com/advisories/GHSA-ghv9-86vm-4v8m) to 7.1.2, [minimatch](https://github.com/advisories/GHSA-cf2h-pxjq-68xw) to 11.0.10, and the two [ws](https://github.com/advisories/GHSA-37g9-w4hg-h9qr) branches to 7.5.14 and 8.23.1. The updated lock produced zero critical and zero high findings. One moderate finding remained for Astro 7.4.0 at this check.
+
 ## Research limitations
 
 Automated standards and documentation cannot establish usability by themselves. Recruiter comprehension and assistive-technology usability should be evaluated with people before adding more visual or interactive complexity.

@@ -1739,7 +1739,7 @@
 | 64 | custom property | `--radius` |
 | 65 | custom property | `--radius-lg` |
 | 66 | custom property | `--shell` |
-| 1098 | custom property | `--shell` |
+| 1066 | custom property | `--shell` |
 
 ## `tests/e2e/current-applications.spec.ts`
 
@@ -1876,39 +1876,41 @@
 | 78 | variable | `publication` |
 | 80 | variable | `response` |
 | 82 | variable | `section` |
-| 125 | variable | `featured` |
-| 139 | variable | `result` |
-| 144 | variable | `coverage` |
-| 153 | variable | `exits` |
-| 170 | variable | `label` |
-| 172 | variable | `row` |
-| 177 | variable | `release` |
-| 179 | variable | `measurements` |
-| 202 | variable | `links` |
-| 228 | variable | `downloads` |
-| 242 | variable | `payload` |
-| 243 | variable | `url` |
-| 256 | variable | `workbench` |
-| 265 | variable | `catalogEntry` |
-| 330 | variable | `context` |
-| 335 | variable | `page` |
-| 341 | variable | `response` |
-| 356 | variable | `scan` |
-| 392 | variable | `skipLink` |
-| 402 | variable | `results` |
-| 413 | variable | `bodyWidth` |
-| 415 | variable | `cards` |
-| 416 | variable | `first` |
-| 417 | variable | `second` |
-| 421 | variable | `navigation` |
-| 422 | variable | `links` |
-| 423 | variable | `expectedNavigation` |
-| 435 | variable | `rows` |
-| 438 | variable | `box` |
-| 455 | variable | `about` |
-| 475 | variable | `revision` |
-| 477 | variable | `search` |
-| 479 | variable | `index` |
+| 106 | variable | `backend` |
+| 117 | variable | `qa` |
+| 145 | variable | `featured` |
+| 159 | variable | `result` |
+| 164 | variable | `coverage` |
+| 173 | variable | `exits` |
+| 190 | variable | `label` |
+| 192 | variable | `row` |
+| 197 | variable | `release` |
+| 199 | variable | `measurements` |
+| 222 | variable | `links` |
+| 248 | variable | `downloads` |
+| 262 | variable | `payload` |
+| 263 | variable | `url` |
+| 276 | variable | `workbench` |
+| 285 | variable | `catalogEntry` |
+| 350 | variable | `context` |
+| 355 | variable | `page` |
+| 361 | variable | `response` |
+| 376 | variable | `scan` |
+| 412 | variable | `skipLink` |
+| 422 | variable | `results` |
+| 433 | variable | `bodyWidth` |
+| 435 | variable | `cards` |
+| 436 | variable | `first` |
+| 437 | variable | `second` |
+| 441 | variable | `navigation` |
+| 442 | variable | `links` |
+| 443 | variable | `expectedNavigation` |
+| 455 | variable | `rows` |
+| 458 | variable | `box` |
+| 475 | variable | `about` |
+| 495 | variable | `revision` |
+| 497 | variable | `search` |
+| 499 | variable | `index` |
 
 ## `tests/e2e/upgrades.spec.ts`
 

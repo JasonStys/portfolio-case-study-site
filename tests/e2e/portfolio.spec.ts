@@ -100,14 +100,34 @@ test("Word-only and full evidence editions remain usable without client JavaScri
 
 test("guides a recruiter from overview to implementation evidence", async ({ page }) => {
   await page.goto("./");
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("why they work");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    "Backend integration and test automation",
+  );
+  const backend = page.getByRole("article", { name: "Backend and API integration" });
+  await expect(backend).toContainText("exports as 0.005 V");
+  await expect(backend.getByRole("link", { name: /import and search test/ })).toHaveAttribute(
+    "href",
+    /\/tests\/python\/test_library\.py#L323-L337$/u,
+  );
+  await backend.getByRole("link", { name: "Backend and API integration" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    "Governed standards for business documents and data",
+  );
+  await page.goBack();
+  const qa = page.getByRole("article", { name: "QA and developer tooling" });
+  await expect(qa).toContainText("coverage is marked partial");
+  await expect(qa.getByRole("link", { name: /exit code test/ })).toHaveAttribute(
+    "href",
+    /\/tests\/test_csharp_measurement\.py#L109-L132$/u,
+  );
+  await expect(page.getByRole("link", { name: "LinkedIn profile", exact: true })).toHaveAttribute(
+    "href",
+    "https://www.linkedin.com/in/jason-stys-31b30b351/",
+  );
   await expect(page.locator("#featured-projects [data-project-card]")).toHaveCount(6);
   await expect(page.locator("#space-highlights [data-project-card]")).toHaveCount(4);
   await expect(page.locator("#drone-highlights [data-project-card]")).toHaveCount(4);
-  await page
-    .getByRole("link", { name: /Read case study/ })
-    .first()
-    .click();
+  await qa.getByRole("link", { name: "QA and developer tooling" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
     "Measured C# coverage without losing target exits",
   );

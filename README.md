@@ -23,7 +23,9 @@ The published application's [illustrated Windows guide](docs/reports/windows-app
 
 ## Why this exists
 
-A broad GitHub profile can make strong work harder to evaluate. This site creates one consistent navigation layer across software engineering, full-stack systems, AI/ML, analytics, cloud infrastructure, cybersecurity, DevOps, accessible web development, firmware, and game technology.
+The homepage gives reviewers two starting points. Backend and API integration opens the Business Knowledge Workbench case and its measurement import regression. QA and developer tooling opens the Code Flow Studio case and its C# exit code regression. Each links to the exact test revision. The LinkedIn profile link leads to Jason's professional history.
+
+The [browser test](tests/e2e/portfolio.spec.ts) opens each case, checks its heading, and checks the two links to the regression tests. On December 3, 2026, all nine local checks for these paths, keyboard access, and narrow screen navigation passed across Chromium, Firefox, and WebKit.
 
 Six featured projects use the same employer-friendly narrative:
 

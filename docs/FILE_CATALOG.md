@@ -176,7 +176,7 @@
 | `src/pages/downloads/portfolio/index.json.ts`                     | Emits separate public portfolio delivery evidence, explicitly null until actual release and guide facts exist.           |
 | `src/pages/drone-systems.astro`                                   | Jason Stys's drone-safety collection with evidence-led highlights and explicit limits.                                   |
 | `src/pages/feed.xml.ts`                                           | Generates an RSS feed of featured case studies without runtime network access.                                           |
-| `src/pages/index.astro`                                           | Renders the employer-facing portfolio overview and six featured engineering cases.                                       |
+| `src/pages/index.astro`                                           | Renders two role-specific reading paths and the featured engineering projects.                                           |
 | `src/pages/projects/[name].astro`                                 | Pre-renders all 67 project purposes, latest workflows, exact-source evidence and limits.                                 |
 | `src/pages/projects/index.astro`                                  | Renders the progressively enhanced catalog with query and exact-facet controls.                                          |
 | `src/pages/robots.txt.ts`                                         | Publishes crawler policy and the absolute sitemap location.                                                              |
